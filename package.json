@@ -1,0 +1,9 @@
+{
+  "name": "evermint",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Catálogo de muestra de recursos digitales originales",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
